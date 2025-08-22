@@ -11,20 +11,20 @@ app.use(cors())
 // const users = []
 
 // ROUTE POST
-app.post('/users', async (req, res) => {
-    // console.log(req) get all the req data
-    // console.log(req.body)
-    // users.push(req.body)
-    // res.send('It works')
-    await prisma.user.create({
-        data: {
-            email: req.body.email,
-            name: req.body.name,
-            age: req.body.age
-        }
-    })
-    res.status(201).json(req.body)
-})
+// app.post('/users', async (req, res) => {
+//     // console.log(req) get all the req data
+//     // console.log(req.body)
+//     // users.push(req.body)
+//     // res.send('It works')
+//     await prisma.user.create({
+//         data: {
+//             email: req.body.email,
+//             name: req.body.name,
+//             age: req.body.age
+//         }
+//     })
+//     res.status(201).json(req.body)
+// })
 
 // ROUTE GET
 app.get('/users', async (req, res) => {
